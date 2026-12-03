@@ -1,0 +1,50 @@
+bridge:
+  ros__parameters:
+    ego_namespace: 'ego_racecar'
+    ego_scan_topic: 'scan'
+    ego_odom_topic: 'odom'
+    ego_opp_odom_topic: 'opp_odom'
+    ego_drive_topic: 'drive'
+
+    opp_namespace: 'opp_racecar'
+    opp_scan_topic: 'opp_scan'
+    opp_odom_topic: 'odom'
+    opp_ego_odom_topic: 'opp_odom'
+    opp_drive_topic: 'opp_drive'
+
+    opp2_namespace: 'opp2_racecar'
+    opp2_scan_topic: 'opp2_scan'
+    opp2_odom_topic: 'odom'
+    opp2_drive_topic: 'opp2_drive'
+
+    opp3_namespace: 'opp3_racecar'
+    opp3_scan_topic: 'opp3_scan'
+    opp3_odom_topic: 'odom'
+    opp3_drive_topic: 'opp3_drive'
+
+    scan_distance_to_base_link: 0.0
+    scan_fov: 4.7
+    scan_beams: 1080
+
+    map_path: '/home/jose/sim_ws/src/F1Tenth-MultiAgent-4Cars-Zandvoort/src/f1tenth_gym_ros/maps/Zandvoort_obs_map'
+    map_img_ext: '.png'
+
+    num_agent: 4
+
+    sx: -4.77
+    sy: -13.33
+    stheta: 1.2435
+
+    sx1: -3.10
+    sy1: -8.40
+    stheta1: 1.2435
+
+    sx2: -1.43
+    sy2: -3.48
+    stheta2: 1.2435
+
+    sx3: 0.24
+    sy3: 1.45
+    stheta3: 1.2435
+
+    kb_teleop: True
