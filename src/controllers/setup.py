@@ -30,6 +30,7 @@ setup(
             'opp_follow = controllers.opp_follow:main',
             'opp2_follow = controllers.opp2_follow:main',
             'opp3_follow = controllers.opp3_follow:main',
+            'multi_odom_logger = controllers.multi_odom_logger:main',
         ],
     },
 )
