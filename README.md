@@ -217,6 +217,7 @@ La telemetría de `telemetria_4_vehiculos.csv` (28,884 muestras en **722.12 s** 
 | **`opp3_racecar`** | **4** | `152.36 – 152.57` | **2.48** | 2.56 | 2.60 | 0.21 | **1,701.25** | 0.51 ($t=69.32\text{ s}$) |
   
 ## 9. Evidencias de Validación
-
+### Rosbag
+https://espolec-my.sharepoint.com/:f:/r/personal/josaumor_espol_edu_ec/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fjosaumor%5Fespol%5Fedu%5Fec%2FDocuments%2Frosbag%5F4%5Fvehiculos&share=cgpL25H8sBHQRKBlMsezOX%5FLEgUDaNBl4X77t6EfsgQLu0S5Ag 
 ### Demostración en Simulación (10 Vueltas + Evasión + Rebase)
 https://youtu.be/9oKsNVZu9XM?si=SmL73R-QXKHYrw5S 
