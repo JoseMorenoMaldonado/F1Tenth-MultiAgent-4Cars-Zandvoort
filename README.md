@@ -201,6 +201,8 @@ Puedes conducir `ego_racecar` manualmente o lanzar el controlador autónomo `gap
 
 ## 8. Validación y Telemetría Multi-Agente
 
+https://espolec-my.sharepoint.com/:x:/g/personal/josaumor_espol_edu_ec/cQpZRTheKVnWRoP-lkHh6wd5EgUDDIZlZVf2FUXMEMMtt-P2RA
+
 La telemetría de `telemetria_4_vehiculos.csv` (28,884 muestras en **722.12 s** totales, con inicio de marcha sincronizado en $t = 35.82\text{ s}$) confirma que los 4 vehículos completaron la prueba **sin colisiones ni detenciones** (0 muestras por debajo de $0.8\text{ m/s}$ tras arrancar) y con múltiples rebases limpios en pista.
 
 ![Resumen de Trayectorias y Velocidades](media/telemetria_4_vehiculos_resumen.png)
