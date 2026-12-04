@@ -199,8 +199,22 @@ Puedes conducir `ego_racecar` manualmente o lanzar el controlador autónomo `gap
 * **La teleoperación con teclado no mueve el vehículo:**
   Haz clic dentro de la terminal donde corre `teleop_twist_keyboard` para darle foco al teclado y asegúrate de que `kb_teleop: True` esté habilitado en `sim.yaml`.
 
+## 8. Validación y Telemetría Multi-Agente
+
+La telemetría de `telemetria_4_vehiculos.csv` (28,884 muestras en **722.12 s** totales, con inicio de marcha sincronizado en $t = 35.82\text{ s}$) confirma que los 4 vehículos completaron la prueba **sin colisiones ni detenciones** (0 muestras por debajo de $0.8\text{ m/s}$ tras arrancar) y con múltiples rebases limpios en pista.
+
+![Resumen de Trayectorias y Velocidades](media/telemetria_4_vehiculos_resumen.png)
+
+### Resumen Estadístico por Vehículo (en marcha: $t \in [35.82, 722.12]\text{ s}$)
+
+| Agente | Vueltas | Tiempo Vuelta Estable (s) | Vel. Media (m/s) | Vel. Mediana (m/s) | Vel. Máx. (m/s) | Desv. Est. ($\sigma$) | Distancia Total (m) | Dist. Mín. a Ego (m) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **`ego_racecar`** | **8** | `82.25 – 84.35` | **4.53** | 4.88 | 5.00 | 0.77 | **3,107.79** | — |
+| **`opp_racecar`** | **5** | `132.11 – 132.23` | **2.91** | 3.02 | 3.20 | 0.36 | **1,998.94** | 0.49 ($t=63.02\text{ s}$) |
+| **`opp2_racecar`** | **5** | `132.12 – 132.36` | **2.86** | 2.95 | 3.00 | 0.24 | **1,960.35** | 0.58 ($t=71.32\text{ s}$) |
+| **`opp3_racecar`** | **4** | `152.36 – 152.57` | **2.48** | 2.56 | 2.60 | 0.21 | **1,701.25** | 0.51 ($t=69.32\text{ s}$) |
   
-## 8. Evidencias de Validación
+## 9. Evidencias de Validación
 
 ### Demostración en Simulación (10 Vueltas + Evasión + Rebase)
 https://youtu.be/9oKsNVZu9XM?si=SmL73R-QXKHYrw5S 
